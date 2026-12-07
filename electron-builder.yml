@@ -1,0 +1,102 @@
+appId: com.nova.desktop
+extends: ./electron-builder.runtime.cjs
+productName: Nova
+artifactName: ${productName}-${version}-${arch}.${ext}
+icon: build/icon.png
+directories:
+  output: release
+electronLanguages:
+  - en-US
+  - zh-CN
+  - ja
+  - ko
+extraMetadata:
+  main: electron/main.cjs
+  novaBundledAsr: true
+extraResources:
+  - from: build-cache/nova-wake-model
+    to: nova-wake-model
+  - from: build-cache/nova-asr-runtime
+    to: nova-asr-runtime
+    filter:
+      - "**/*"
+      - "!**/__pycache__/**"
+      - "!**/*.pyc"
+      - "!**/*.incomplete"
+asar: true
+asarUnpack:
+  - node_modules/sherpa-onnx*/**/*
+  - node_modules/node-pty/**/*
+  - dist/**/*
+  - electron/**/*.cjs
+  - electron/**/*.py
+  - scripts/**/*.cjs
+  - scripts/**/*.py
+  - node_modules/stockfish/bin/stockfish-18-lite-single.*
+  - vendor/ragflow-lite/**/*
+npmRebuild: false
+win:
+  icon: build/icon.ico
+  executableName: Nova
+  signAndEditExecutable: false
+  target:
+    - target: nsis
+      arch:
+        - x64
+    - target: portable
+      arch:
+        - x64
+nsis:
+  artifactName: ${productName}-Setup-${version}-win-${arch}.${ext}
+  shortcutName: Nova
+  oneClick: false
+  allowToChangeInstallationDirectory: true
+  packElevateHelper: false
+  include: installer/nova-runtime-components.nsh
+portable:
+  artifactName: ${productName}-Portable-${version}-win-${arch}.${ext}
+mac:
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+  category: public.app-category.productivity
+  identity: "-"
+  hardenedRuntime: false
+  minimumSystemVersion: "14.0"
+  signIgnore:
+    - .*/nova-asr-runtime/.*
+    # osx-sign follows framework symlink aliases with stat(). Sign the real
+    # Versions/A payload and the framework bundle, not duplicate alias paths.
+    - .*/Electron Framework\.framework/(Electron Framework|Helpers|Libraries|Resources|Versions/Current)(/.*)?$
+  extendInfo:
+    NSMicrophoneUsageDescription: NOVA uses the microphone for local speech recognition when you start recording.
+    NSCameraUsageDescription: NOVA uses the camera only when you enable camera input.
+  target:
+    - dmg
+    - zip
+dmg:
+  artifactName: ${productName}-${version}-mac-${arch}.${ext}
+linux:
+  maintainer: Nova Team <nova-team@users.noreply.github.com>
+  icon: build/icon.png
+  executableName: nova
+  category: Utility
+  artifactName: ${productName}-${version}-linux-${arch}.${ext}
+  target:
+    - target: AppImage
+      arch:
+        - x64
+    - target: deb
+      arch:
+        - x64
+    - target: tar.gz
+      arch:
+        - x64
+appImage:
+  artifactName: ${productName}-${version}-linux-${arch}.${ext}
+deb:
+  artifactName: ${productName}-${version}-linux-${arch}.${ext}
+
+publish:
+  provider: github
+  owner: MeerTech0
+  repo: nova
+  releaseType: release

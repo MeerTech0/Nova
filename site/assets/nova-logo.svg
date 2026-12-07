@@ -1,0 +1,60 @@
+<svg width="1024" height="1024" viewBox="0 0 1024 1024" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1024" y2="1024" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#181B22"/>
+      <stop offset="0.55" stop-color="#0E1015"/>
+      <stop offset="1" stop-color="#1E2129"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0" cy="0" r="1" gradientTransform="translate(512 432) scale(430)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#E8ECF4" stop-opacity="0.20"/>
+      <stop offset="0.5" stop-color="#9AA3B5" stop-opacity="0.06"/>
+      <stop offset="1" stop-color="#0E1015" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="chrome" x1="300" y1="190" x2="724" y2="834" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="0.28" stop-color="#E4E8EF"/>
+      <stop offset="0.52" stop-color="#AEB6C4"/>
+      <stop offset="0.75" stop-color="#D6DBE4"/>
+      <stop offset="1" stop-color="#7E8798"/>
+    </linearGradient>
+    <linearGradient id="chrome2" x1="512" y1="300" x2="512" y2="724" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#F8FAFC"/>
+      <stop offset="0.5" stop-color="#C2C9D5"/>
+      <stop offset="1" stop-color="#8D96A7"/>
+    </linearGradient>
+    <radialGradient id="core" cx="0" cy="0" r="1" gradientTransform="translate(512 512) scale(120)" gradientUnits="userSpaceOnUse">
+      <stop offset="0" stop-color="#FFFFFF"/>
+      <stop offset="1" stop-color="#C7CEDA"/>
+    </radialGradient>
+    <clipPath id="tile">
+      <rect x="32" y="32" width="960" height="960" rx="224"/>
+    </clipPath>
+    <filter id="soft" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="18"/>
+    </filter>
+  </defs>
+
+  <!-- dark tile -->
+  <g clip-path="url(#tile)">
+    <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#bg)"/>
+    <rect x="32" y="32" width="960" height="960" rx="224" fill="url(#glow)"/>
+    <!-- fine silver ring -->
+    <circle cx="512" cy="512" r="356" stroke="url(#chrome2)" stroke-opacity="0.5" stroke-width="3"/>
+    <circle cx="512" cy="512" r="356" stroke="#FFFFFF" stroke-opacity="0.12" stroke-width="12" filter="url(#soft)"/>
+    <!-- orbit dot -->
+    <circle cx="868" cy="512" r="17" fill="#F4F6FA"/>
+    <circle cx="868" cy="512" r="17" fill="#FFFFFF" opacity="0.45" filter="url(#soft)"/>
+    <!-- nova star -->
+    <path d="M512 196 C530 330 616 416 750 434 C616 452 530 538 512 672 C494 538 408 452 274 434 C408 416 494 330 512 196Z" fill="url(#chrome)"/>
+    <path d="M512 300 C524 388 583 447 671 459 C583 471 524 530 512 618 C500 530 441 471 353 459 C441 447 500 388 512 300Z" fill="url(#bg)" opacity="0.28"/>
+    <!-- horizontal accent star -->
+    <path d="M676 700 C682 738 715 771 753 777 C715 783 682 816 676 854 C670 816 637 783 599 777 C637 771 670 738 676 700Z" fill="url(#chrome2)"/>
+    <!-- core light -->
+    <circle cx="512" cy="434" r="54" fill="url(#core)" opacity="0.95"/>
+    <circle cx="512" cy="434" r="54" fill="#FFFFFF" opacity="0.5" filter="url(#soft)"/>
+    <!-- bottom N-notch hint: subtle ground shadow -->
+    <ellipse cx="512" cy="806" rx="150" ry="18" fill="#000000" opacity="0.35" filter="url(#soft)"/>
+  </g>
+  <!-- inner edge highlight -->
+  <rect x="33.5" y="33.5" width="957" height="957" rx="222.5" stroke="#FFFFFF" stroke-opacity="0.10" stroke-width="3"/>
+</svg>

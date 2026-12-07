@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nova — the desktop robot that actually gets things done</title>
+<meta name="description" content="Nova is an open-source desktop AI companion: a silver robot with a living 3D body, realtime voice, long-term memory, and an agent runtime that can research, code, and operate your computer.">
+<meta name="theme-color" content="#0b0d10">
+<meta property="og:title" content="Nova — desktop AI companion">
+<meta property="og:description" content="A silver robot on your desktop. Voice, memory, and real computer actions — open source, Windows · macOS · Linux.">
+<meta property="og:image" content="/assets/nova-hero.png">
+<link rel="icon" href="/assets/nova-logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+
+<header class="nav">
+  <a class="brand" href="#top" aria-label="Nova home">
+    <img src="/assets/nova-logo.svg" alt="" width="30" height="30">
+    <span>NOVA</span>
+  </a>
+  <nav class="nav-links" aria-label="Main">
+    <a href="#body">The body</a>
+    <a href="#abilities">Abilities</a>
+    <a href="#install">Install</a>
+    <a href="#memory">Memory</a>
+    <a href="https://github.com/MeerTech0/nova" target="_blank" rel="noopener">GitHub ↗</a>
+  </nav>
+  <a class="btn btn-small" href="#install">Download</a>
+</header>
+
+<main id="top">
+
+  <!-- ================= HERO ================= -->
+  <section class="hero">
+    <div class="hero-copy">
+      <p class="eyebrow"><span class="dot"></span> Open source · v2.0.0 · Windows · macOS · Linux</p>
+      <h1>A robot that lives<br>on your desktop.</h1>
+      <p class="lede">Nova is not a chat window with a face taped on. She&nbsp;has a body you can see, a voice you can talk to, a memory that keeps what matters — and hands that can actually use your computer.</p>
+      <div class="cta-row">
+        <a class="btn" id="downloadBtn" href="https://github.com/MeerTech0/nova/releases">Download Nova <span class="os-tag" data-os>for your OS</span></a>
+        <a class="btn ghost" href="https://github.com/MeerTech0/nova" target="_blank" rel="noopener">View source</a>
+      </div>
+      <div class="proof">
+        <div class="proof-item"><strong>36</strong><span>expressions</span></div>
+        <div class="proof-item"><strong>44</strong><span>motions</span></div>
+        <div class="proof-item"><strong>19</strong><span>humanoid bones</span></div>
+        <div class="proof-item"><strong>0</strong><span>cloud lock-in</span></div>
+      </div>
+    </div>
+
+    <div class="hero-stage">
+      <div class="stage-frame">
+        <img class="hero-bot" src="/assets/nova-hero.png" alt="Nova, an original silver humanoid robot with a dark visor and a glowing star-core on the chest">
+        <div class="scan" aria-hidden="true"></div>
+        <div class="stage-meta">
+          <span>NOVA · LIVE MODEL</span>
+          <span class="mono">VRM 1.0</span>
+        </div>
+        <div class="stage-hud" aria-hidden="true">
+          <span>X 0.00</span><span>Y 1.32</span><span>Z 2.40</span>
+        </div>
+      </div>
+      <div class="chips">
+        <span class="chip">realtime lip-sync</span>
+        <span class="chip">blink engine</span>
+        <span class="chip">star-core reacts to mood</span>
+      </div>
+    </div>
+  </section>
+
+  <div class="marquee" aria-hidden="true">
+    <div class="marquee-track">
+      <span>SEE</span><i></i><span>LISTEN</span><i></i><span>REMEMBER</span><i></i><span>ACT</span><i></i><span>EXPLAIN</span><i></i>
+      <span>SEE</span><i></i><span>LISTEN</span><i></i><span>REMEMBER</span><i></i><span>ACT</span><i></i><span>EXPLAIN</span><i></i>
+    </div>
+  </div>
+
+  <!-- ================= THE BODY ================= -->
+  <section id="body" class="section split">
+    <div class="section-copy">
+      <p class="kicker">01 / The body</p>
+      <h2>She has a face. And a shell to put it in.</h2>
+      <p>Most assistants live in a tab. Nova lives on your screen the way a person sits across a table: a full 3D robot rendered in real time, driven by a proper character runtime — not a sprite animation loop.</p>
+      <ul class="ticks">
+        <li><b>VRM humanoid rig.</b> 19 bones mapped to the standard humanoid spec, so every Mixamo motion retargets onto her automatically.</li>
+        <li><b>A face made of light.</b> LED eyes and visor morphs for blink, focus, joy, anger, surprise — 14 blendshapes driven by the emotion mixer.</li>
+        <li><b>Voice you can see.</b> Lip-sync is sampled from the actual speech envelope, not a canned loop.</li>
+        <li><b>A body that reacts.</b> The star-core on her chest brightens with mood, and the idle engine keeps her breathing when you're not talking.</li>
+      </ul>
+    </div>
+    <div class="section-visual grid3">
+      <figure><img src="/assets/nova-face_neutral.png" alt="Nova's neutral visor state"><figcaption>idle</figcaption></figure>
+      <figure><img src="/assets/nova-face_blink.png" alt="Nova with a blink morph applied"><figcaption>blink · morph 0.92</figcaption></figure>
+      <figure><img src="/assets/nova-side.png" alt="Nova profile"><figcaption>profile</figcaption></figure>
+    </div>
+  </section>
+
+  <!-- ================= ABILITIES ================= -->
+  <section id="abilities" class="section">
+    <p class="kicker">02 / Abilities</p>
+    <h2>Companion by default, operator when it counts.</h2>
+    <div class="cards">
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><path d="M3 5h18v11H3zM8 20h8M12 16v4"/></svg><h3>Sees your screen</h3></div><p>With permission, Nova reads windows, regions, and files so you never have to re-explain the context you're staring at.</p></article>
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><path d="M12 3v18M5 8c2 2 12 2 14 0M5 16c2-2 12-2 14 0"/></svg><h3>Talks naturally</h3></div><p>Streaming voice in and out, wake-word listening, and a quiet text mode for when your mic is off and your hands are full.</p></article>
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><path d="M4 6h16M4 12h10M4 18h7"/></svg><h3>Writes and codes</h3></div><p>Multi-file edits, diffs you can review, shell commands with approval — Nova works like a careful engineer, not an autocomplete.</p></article>
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8"/><path d="M12 4v8l5 3"/></svg><h3>Remembers for real</h3></div><p>Preferences, projects, and relationship context persist across sessions in an inspectable local memory ledger. You can read it, edit it, delete it.</p></article>
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><path d="M4 17l6-6 4 3 6-7"/></svg><h3>Acts on your machine</h3></div><p>Files, email, browser, terminal, even Android over ADB — one auditable tool path with a permission gate in front of every consequential action.</p></article>
+      <article class="card"><div class="card-top"><svg viewBox="0 0 24 24"><path d="M12 3l7 4v5c0 4-3 7-7 9-4-2-7-5-7-9V7z"/></svg><h3>Stays yours</h3></div><p>Bring your own model — local Ollama or vLLM, or a hosted API. Everything Nova stores stays on disk, in a folder you choose.</p></article>
+    </div>
+  </section>
+
+  <!-- ================= EXPRESSIONS ================= -->
+  <section class="section split reverse">
+    <div class="section-visual">
+      <img class="emote-grid" src="/assets/emotes.png" alt="Grid of Nova expression stickers: happy, love, cool, sleepy, angry, wave, sparkle, thumbs up, sad, thinking, party, shy">
+    </div>
+    <div class="section-copy">
+      <p class="kicker">03 / Expressions</p>
+      <h2>Emotion is a protocol, not an emoji salad.</h2>
+      <p>Nova's replies carry a structured <code>persona_surface</code> — emotion, intensity, gesture intent, gaze target. The character runtime turns that into motion, expression, and posture, so what you see always matches what she's doing.</p>
+      <p class="muted">36 hand-built expression states. 44 motion clips. One character state machine deciding which is honest.</p>
+      <a class="link" href="https://github.com/MeerTech0/nova/blob/main/docs/design/character.md">How the character runtime works →</a>
+    </div>
+  </section>
+
+  <!-- ================= MEMORY ================= -->
+  <section id="memory" class="section memory">
+    <div class="section-copy center">
+      <p class="kicker">04 / Memory</p>
+      <h2>She remembers the things you'd rather not repeat.</h2>
+      <p class="center-lede">Long-term memory is the difference between a tool and a companion. Nova keeps a local ledger of what matters, retrieves it with a hybrid lexical + embedding search, and shows you exactly what she pulled before she speaks.</p>
+    </div>
+    <div class="mem-grid">
+      <div class="mem-card"><span class="mono">preferences</span><h4>"Call me by my first name."</h4><p>Captured once, applied every session, editable in the control panel.</p></div>
+      <div class="mem-card"><span class="mono">projects</span><h4>"The repo is at ~/work/nova."</h4><p>Project context is scoped, so different work doesn't bleed together.</p></div>
+      <div class="mem-card"><span class="mono">relationship</span><h4>"It's been a long week."</h4><p>Tone adapts to how you actually talk, without pretending to feel more than she does.</p></div>
+      <div class="mem-card"><span class="mono">control</span><h4>Inspect. Edit. Delete.</h4><p>Every memory is a row you can read. Nothing leaves the machine unless you send it.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= INSTALL ================= -->
+  <section id="install" class="section install">
+    <p class="kicker">05 / Install</p>
+    <h2>Get her onto your machine in a minute.</h2>
+    <p class="center-lede">Signed builds for all three desktop platforms. No account, no telemetry, no installer bloat.</p>
+
+    <div class="os-tabs" role="tablist" aria-label="Operating system">
+      <button class="os-tab active" data-os="windows" role="tab" aria-selected="true">Windows</button>
+      <button class="os-tab" data-os="macos" role="tab" aria-selected="false">macOS</button>
+      <button class="os-tab" data-os="linux" role="tab" aria-selected="false">Linux</button>
+    </div>
+
+    <div class="install-panel">
+      <div class="install-card os-panel active" data-panel="windows">
+        <div class="install-head"><span class="mono">Windows 10 · 11 · x64</span><span class="badge">NSIS · portable</span></div>
+        <a class="install-row primary" href="https://github.com/MeerTech0/nova/releases/latest/download/Nova-Setup-win-x64.exe">
+          <span class="file-ico">⬇</span><div><b>Nova-Setup-win-x64.exe</b><small>Per-user installer · web &amp; wake-word runtime included</small></div><span class="size">~180 MB</span>
+        </a>
+        <a class="install-row" href="https://github.com/MeerTech0/nova/releases/latest/download/Nova-Portable-win-x64.exe">
+          <span class="file-ico">▣</span><div><b>Nova-Portable-win-x64.exe</b><small>Single executable, no installation</small></div><span class="size">~180 MB</span>
+        </a>
+        <p class="install-note">Installer remembers your data on update. Uninstall leaves your memory folder intact unless you ask it not to.</p>
+      </div>
+
+      <div class="install-card os-panel" data-panel="macos">
+        <div class="install-head"><span class="mono">macOS 14+ · Apple Silicon & Intel</span><span class="badge">DMG · ZIP</span></div>
+        <a class="install-row primary" href="https://github.com/MeerTech0/nova/releases/latest">
+          <span class="file-ico">⬇</span><div><b>Nova-2.0.0-mac-arm64.dmg</b><small>Apple Silicon (M1 and later)</small></div><span class="size">~200 MB</span>
+        </a>
+        <a class="install-row" href="https://github.com/MeerTech0/nova/releases/latest">
+          <span class="file-ico">▣</span><div><b>Nova-2.0.0-mac-x64.dmg</b><small>Intel Macs (macOS 14+)</small></div><span class="size">~210 MB</span>
+        </a>
+        <p class="install-note">Unsigned local build: right-click → Open the first time, or allow it in System Settings → Privacy &amp; Security.</p>
+      </div>
+
+      <div class="install-card os-panel" data-panel="linux">
+        <div class="install-head"><span class="mono">Linux · x64</span><span class="badge">AppImage · deb · tar.gz</span></div>
+        <a class="install-row primary" href="https://github.com/MeerTech0/nova/releases/latest">
+          <span class="file-ico">⬇</span><div><b>Nova-2.0.0-linux-x64.AppImage</b><small>Portable, chmod +x and run</small></div><span class="size">~180 MB</span>
+        </a>
+        <a class="install-row" href="https://github.com/MeerTech0/nova/releases/latest">
+          <span class="file-ico">▣</span><div><b>nova_2.0.0_amd64.deb</b><small>Debian / Ubuntu package</small></div><span class="size">~170 MB</span>
+        </a>
+        <pre class="code"><span class="c"># AppImage</span>
+chmod +x Nova-2.0.0-linux-x64.AppImage
+./Nova-2.0.0-linux-x64.AppImage</pre>
+        <p class="install-note">AppImage needs FUSE; on newer distros run with <code>--appimage-extract-and-run</code>.</p>
+      </div>
+    </div>
+
+    <div class="install-extra">
+      <div class="extra"><h4>Update in place</h4><p>Nova checks for updates on launch and installs them without touching your memory folder.</p></div>
+      <div class="extra"><h4>Verify what you run</h4><p>Every release ships <code>SHA256SUMS</code> and blockmaps, so you can check the binary before you trust it.</p></div>
+      <div class="extra"><h4>Run from source</h4><p><code>pnpm install &amp;&amp; pnpm dev</code> — the full character runtime boots on a local Vite server.</p></div>
+    </div>
+  </section>
+
+  <!-- ================= PRIVACY ================= -->
+  <section class="section banner">
+    <div class="banner-inner">
+      <div>
+        <p class="kicker">06 / Trust</p>
+        <h2>Her eyes are on a leash.</h2>
+        <p>Screen capture, file access, microphone, and shell commands each sit behind an explicit permission you grant per capability — and every tool call writes an audit line you can replay.</p>
+      </div>
+      <div class="trust-list">
+        <div><span class="mono">capture</span><b>Region-scoped</b></div>
+        <div><span class="mono">files</span><b>Boundary-enforced</b></div>
+        <div><span class="mono">shell</span><b>Approval-gated</b></div>
+        <div><span class="mono">audio</span><b>Local by default</b></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section final-cta">
+    <img src="/assets/nova-logo.svg" alt="" width="72" height="72" class="cta-logo">
+    <h2>Your desktop could use a colleague.</h2>
+    <p>Free, open source (MIT), and built to be read line by line.</p>
+    <div class="cta-row center">
+      <a class="btn" href="https://github.com/MeerTech0/nova/releases">Download Nova</a>
+      <a class="btn ghost" href="https://github.com/MeerTech0/nova" target="_blank" rel="noopener">Star on GitHub</a>
+    </div>
+  </section>
+</main>
+
+<footer class="footer">
+  <div class="foot-brand"><img src="/assets/nova-logo.svg" alt="" width="22" height="22"><span>NOVA</span></div>
+  <p>An original character and open desktop agent. Built on the AILIS project, reborn as Nova.</p>
+  <div class="foot-links">
+    <a href="https://github.com/MeerTech0/nova">GitHub</a>
+    <a href="https://github.com/MeerTech0/nova/blob/main/LICENSE">License</a>
+    <a href="https://github.com/MeerTech0/nova/issues">Issues</a>
+  </div>
+</footer>
+
+<script src="/main.js" defer></script>
+</body>
+</html>
